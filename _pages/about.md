@@ -160,7 +160,7 @@ My research spans stable and scalable finite element methods for interface-coupl
 
 ## Journal Articles
 
-1. Xiaobin Li, Leevan Ling, **Yizhong Sun**\*. [*Trajectory-Based RBF Collocation Method via Closest-Point Embedding for Surface Advection--Diffusion Equations*](https://arxiv.org/abs/2601.18186). Accepted, **SIAM Journal on Scientific Computing** (2026).
+1. Xiaobin Li, Leevan Ling, **Yizhong Sun**\*. [*Trajectory-Based RBF Collocation Method via Closest-Point Embedding for Surface Advection--Diffusion Equations*](https://epubs.siam.org/doi/10.1137/25M1784065). **SIAM Journal on Scientific Computing** 48(6), A3717-A3743 (2026).
 
 2. Chunchi Liu, Yao Rong\*, **Yizhong Sun**\*, Jiaping Yu, Haibiao Zheng. [*Multi-Level Monte Carlo Ensemble Domain Decomposition Method for the Random Stokes--Darcy Models with Uncertain Parameters*](https://doi.org/10.1016/j.jcp.2026.114800). **Journal of Computational Physics**, 556, 114800 (2026).
 
