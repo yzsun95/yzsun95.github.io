@@ -190,4 +190,6 @@ My research spans stable and scalable finite element methods for interface-coupl
     
 14. Xiaobin Li, Leevan Ling, **Yizhong Sun**\*. [*Local Regularity Estimation through Sobolev-Scale Norm Profile*](https://arxiv.org/abs/2601.20207). arXiv:2601.20207 (2026).
 
-15. Zijuan Xin, Chenyao Wang, Feng Shi, **Yizhong Sun**\*. [*PINN-Based Kolmogorov--Arnold Networks with RAR-D Adaptive Sampling for Solving Elliptic Interface Problems*](https://arxiv.org/abs/2602.01876). arXiv:2602.01876 (2026).
+15.  Xiaobin Li, Leevan Ling, **Yizhong Sun**\*. [*Characteristic Prediction and Regularity-Guided Eulerian Correction for Viscous Conservation Laws on Surfaces*](https://arxiv.org/abs/2612.46272). arXiv:2612.46272 (2026).
+
+16. Zijuan Xin, Chenyao Wang, Feng Shi, **Yizhong Sun**\*. [*PINN-Based Kolmogorov--Arnold Networks with RAR-D Adaptive Sampling for Solving Elliptic Interface Problems*](https://arxiv.org/abs/2602.01876). arXiv:2602.01876 (2026).
